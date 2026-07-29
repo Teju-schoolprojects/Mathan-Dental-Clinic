@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mathan Dental Clinic in Ganapathy, Coimbatore. Over a decade of dental excellence since 2013 led by Dr. Mathan Kumar. Specializing in advanced laser dentistry, tooth reshaping, maxillofacial surgery, and prosthodontics.">
+    <meta name="keywords" content="Mathan Dental Clinic, Dentist in Ganapathy, Dentist in Coimbatore, Laser Dentistry Coimbatore, Tooth Reshaping, Dr Mathan Kumar, Dental Clinic Ganapathy">
+    <meta name="author" content="Mathan Dental Clinic">
+    <title>Mathan Dental Clinic | Advanced Laser & Multispeciality Dental Care, Coimbatore</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Local Styles -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    <!-- Premium Header & Frosted Navigation -->
+    <header class="header">
+        <div class="container navbar">
+            <a href="#home" class="logo-area">
+                <!-- Premium Inline SVG Dental Logo (No external file needed) -->
+                <svg class="logo-svg" xmlns="http://www.w3.org/2000/svg" width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="url(#logoGradient)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <defs>
+                        <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="var(--color-primary)" />
+                            <stop offset="100%" stop-color="var(--color-accent)" />
+                        </linearGradient>
+                    </defs>
+                    <path d="M7 12c0 3.87 3.13 7 7 7 1.5 0 2.87-.47 4-1.26a1 1 0 0 0 .37-1.12l-1.5-4.5a1 1 0 0 0-.95-.68H14a3 3 0 0 1-3-3V7.58a1 1 0 0 0-.68-.95l-4.5-1.5a1 1 0 0 0-1.12.37A6.97 6.97 0 0 0 7 12z"></path>
+                    <path d="M18 4v4M16 6h4"></path>
+                </svg>
+                <div class="logo-text">
+                    <span class="logo-title">MATHAN</span>
+                    <span class="logo-subtitle">DENTAL CLINIC</span>
+                </div>
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#gallery" class="nav-link">Clinic Gallery</a>
+                <a href="#reviews" class="nav-link">Reviews</a>
+                <a href="#booking" class="nav-link">Book Now</a>
+                <a href="#timings" class="nav-link">Timings</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggleBtn" aria-label="Toggle Theme">
+                    <!-- Light Mode Icon (Sun) -->
+                    <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                    <!-- Dark Mode Icon (Moon) -->
+                    <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                </button>
+                <a href="tel:+919629076996" class="btn btn-primary nav-cta">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                    <span>96290 76996</span>
+                </a>
+                <button class="hamburger-menu" id="menuToggleBtn" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-bg"></div>
+            <div class="container hero-content">
+                <div class="hero-text-block">
+                    <h1 class="hero-title">Your Smile, Engineered with <span class="text-gradient">Precision Care</span></h1>
+                    <p class="hero-description">Experience advanced multispeciality dentistry in Ganapathy, Coimbatore. Led by Dr. Mathan Kumar, we specialize in painless laser procedures, aesthetic tooth reshaping, and custom prosthodontics for your lifetime oral health.</p>
+                    <div class="hero-ctas">
+                        <a href="#booking" class="btn btn-primary btn-large">Book an Appointment</a>
+                        <a href="#services" class="btn btn-secondary btn-large">Explore Services</a>
+                    </div>
+                </div>
+
+                <!-- Video Showcase Card on the Right -->
+                <div class="hero-video-card-wrapper">
+                    <div class="hero-video-card">
+                        <video autoplay loop muted playsinline class="hero-card-video">
+                            <source src="assets/videos/hero_background.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="scroll-indicator">
+                <a href="#about" aria-label="Scroll Down">
+                    <span class="mouse-icon"><span class="wheel"></span></span>
+                </a>
+            </div>
+        </section>
+
+        <!-- About Section (Featuring Real Clinic Entry Doorway Photo) -->
+        <section id="about" class="about-section py-large">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-image-wrapper">
+                        <div class="about-image-frame">
+                            <!-- Real photo from Justdial scrape: Entryway doorway -->
+                            <img src="https://images.jdmagicbox.com/comp/coimbatore/u7/0422px422.x422.140930173032.z9u7/catalogue/mathan-multispeciality-dental-clinic-ganapathy-coimbatore-dentists-euqysgexpt.jpg" alt="Mathan Multispeciality Dental Clinic Entry Doorway" class="about-img">
+                            <div class="experience-badge">
+                                <span class="exp-years">13+</span>
+                                <span class="exp-text">Years of<br>Expertise</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-text-content">
+                        <span class="section-subtitle">WELCOME TO MATHAN MULTISPECIALITY DENTAL CLINIC</span>
+                        <h2 class="section-title">A Legacy of Quality Dental Care & Healthy Smiles</h2>
+                        <p class="about-para">Since our establishment in 2013, Mathan Dental Clinic has stood as a beacon of trustworthy and high-quality oral healthcare in Ganapathy, Coimbatore. Founded and led by <strong>Dr. Mathan Kumar (Proprietor)</strong>, our clinic is committed to combining professional clinical skill with compassionate patient care.</p>
+                        <p class="about-para">We operate with the core philosophy of pain prevention and cosmetic perfection. By utilizing advanced equipment, specializing in state-of-the-art <strong>Laser Dentistry</strong>, and adhering to strict sterilization protocols, we deliver safe and lasting results for every member of your family.</p>
+                        
+                        <div class="feature-bullets">
+                            <div class="bullet-item">
+                                <div class="bullet-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                </div>
+                                <div class="bullet-desc">
+                                    <strong>Advanced Laser Setup:</strong> Minimizes bleeding, pain, and recovery times for surgeries and gum therapies.
+                                </div>
+                            </div>
+                            <div class="bullet-item">
+                                <div class="bullet-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                </div>
+                                <div class="bullet-desc">
+                                    <strong>Experienced Specialists:</strong> Comprehensive diagnostics and treatment plans customized to your timeline.
+                                </div>
+                            </div>
+                            <div class="bullet-item">
+                                <div class="bullet-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                </div>
+                                <div class="bullet-desc">
+                                    <strong>Sterile & Hygienic Environment:</strong> Standardized multi-stage instrument sanitization for absolute patient safety.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services-section py-large bg-alt">
+            <div class="container">
+                <div class="text-center mb-large">
+                    <span class="section-subtitle">OUR SPECIALTIES</span>
+                    <h2 class="section-title">Multispeciality Dental Services</h2>
+                    <p class="section-desc max-w-600">We offer a full spectrum of dental treatments, from routine cleaning and aesthetics to complex oral surgeries, all performed using modern techniques.</p>
+                </div>
+                
+                <div class="services-grid">
+                    <!-- Service 1: Laser Dentistry -->
+                    <div class="service-card">
+                        <div class="service-img-wrapper-card">
+                            <img src="assets/images/specialty_laser.jpg" alt="Laser Dentistry Treatment" class="service-img-card">
+                        </div>
+                        <div class="service-icon-box laser-accent">
+                            <!-- Custom Laser/Sparkle SVG Icon -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path><path d="m19 12-3-3 3-3M5 12l3 3-3 3"></path></svg>
+                        </div>
+                        <h3 class="service-name">Laser Dentistry</h3>
+                        <p class="service-text">Advanced, drill-free treatment for cavities, gum reshaping, root therapies, and soft tissue surgeries. High precision with virtually zero pain or bleeding.</p>
+                        <span class="service-highlight-tag">Clinic Highlight</span>
+                    </div>
+
+                    <!-- Service 2: Tooth Reshaping -->
+                    <div class="service-card">
+                        <div class="service-img-wrapper-card">
+                            <img src="assets/images/specialty_reshaping.jpg" alt="Tooth Reshaping and Contouring Cosmetic Dentistry" class="service-img-card">
+                        </div>
+                        <div class="service-icon-box cosmetic-accent">
+                            <!-- Custom Tooth/Sparkle SVG Icon -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 12c0 3.87 3.13 7 7 7 1.5 0 2.87-.47 4-1.26a1 1 0 0 0 .37-1.12l-1.5-4.5a1 1 0 0 0-.95-.68H14a3 3 0 0 1-3-3V7.58a1 1 0 0 0-.68-.95l-4.5-1.5a1 1 0 0 0-1.12.37A6.97 6.97 0 0 0 7 12z"></path><path d="M18 4v4M16 6h4"></path></svg>
+                        </div>
+                        <h3 class="service-name">Tooth Reshaping & Contouring</h3>
+                        <p class="service-text">Subtle, quick cosmetic alterations to chip margins, uneven tooth lengths, and minor structural gaps. Enhance your natural smile in a single session.</p>
+                    </div>
+
+                    <!-- Service 3: Maxillofacial Surgery -->
+                    <div class="service-card">
+                        <div class="service-img-wrapper-card">
+                            <img src="assets/images/specialty_surgery.jpg" alt="OPG CBCT X-ray machine for Oral Surgery" class="service-img-card">
+                        </div>
+                        <div class="service-icon-box surgery-accent">
+                            <!-- Custom Scalpel/Surgery SVG Icon -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.07 7.07l-9.3 9.3a1 1 0 0 1-1.4 0l-1.6-1.6a1 1 0 0 1 0-1.4l9.3-9.3a6 6 0 0 1 7.07-7.07z"></path></svg>
+                        </div>
+                        <h3 class="service-name">Oral & Maxillofacial Surgery</h3>
+                        <p class="service-text">Surgical extractions of impacted wisdom teeth, surgical root canals (apicoectomy), and expert management of jaw trauma and facial fractures.</p>
+                    </div>
+
+                    <!-- Service 4: Fixed Prosthodontics -->
+                    <div class="service-card">
+                        <div class="service-img-wrapper-card">
+                            <img src="assets/images/specialty_prosthodontics.jpg" alt="Fixed Prosthodontics bridge on model" class="service-img-card">
+                        </div>
+                        <div class="service-icon-box prostho-accent">
+                            <!-- Custom Tooth Crown SVG Icon -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12c0-3.3-3.6-6-8-6s-8 2.7-8 6c0 1 .3 2 1 2.8L5 20h14l-2-5.2c.7-.8 1-1.8 1-2.8z"></path><path d="M10 6V4M14 6V4M12 12h.01"></path></svg>
+                        </div>
+                        <h3 class="service-name">Fixed Prosthodontics</h3>
+                        <p class="service-text">Permanent structural restoration using high-grade zirconium crowns, dental bridges, and advanced implant-supported dentures for optimal chewing and aesthetics.</p>
+                    </div>
+
+                    <!-- Service 5: Bleeding Gums Treatment -->
+                    <div class="service-card">
+                        <div class="service-img-wrapper-card">
+                            <img src="assets/images/specialty_bleeding_gums.jpg" alt="Gums anatomy diagram for bleeding gums treatment" class="service-img-card">
+                        </div>
+                        <div class="service-icon-box periodontics-accent">
+                            <!-- Custom Gum Health/Shield SVG Icon -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg>
+                        </div>
+                        <h3 class="service-name">Bleeding Gums Treatment</h3>
+                        <p class="service-text">Comprehensive periodontal therapy. Advanced ultrasonic scaling, laser-assisted root planing, and deep gum pockets disinfection to reverse gingivitis.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Official Clinic Image & Transformations Gallery (Replacing slide-over mockup) -->
+        <section id="gallery" class="gallery-section py-large">
+            <div class="container">
+                <div class="text-center mb-large">
+                    <span class="section-subtitle">CLINIC PHOTOGRAPHY</span>
+                    <h2 class="section-title">Official Clinic Gallery & Results</h2>
+                    <p class="section-desc max-w-600">Review genuine images of our clinic interiors, state-of-the-art operatory setups, real patient smile transformations, and local sign board indicators.</p>
+                </div>
+
+                <div class="gallery-slider-wrapper">
+                    <button class="gallery-control-btn prev-btn" id="prevGalleryBtn" aria-label="Previous photos">←</button>
+                    <div class="gallery-slider-container" id="gallerySliderContainer">
+                        <div class="gallery-track" id="galleryTrack">
+                    <!-- Card 1: Tamil Signboard -->
+                    <div class="gallery-card">
+                        <div class="gallery-img-wrapper">
+                            <img src="assets/images/signboard.png" alt="Mathan Dental Clinic Tamil Signboard" class="gallery-img">
+                        </div>
+                    </div>
+
+                    <!-- Card 2: White Tooth Model -->
+                    <div class="gallery-card">
+                        <div class="gallery-img-wrapper">
+                            <img src="assets/images/tooth_model.png" alt="White Tooth Model on Reflective Surface" class="gallery-img">
+                        </div>
+                    </div>
+
+                    <!-- Card 3: 9th Anniversary Card -->
+                    <div class="gallery-card">
+                        <div class="gallery-img-wrapper">
+                            <img src="assets/images/anniversary_9.png" alt="Mathan Dental Clinic 9th Anniversary" class="gallery-img">
+                        </div>
+                    </div>
+
+                    <!-- Card 4: Smile Before/After -->
+                    <div class="gallery-card">
+                        <div class="gallery-img-wrapper">
+                            <img src="assets/images/smile_before_after.png" alt="Smile transformation result" class="gallery-img">
+                        </div>
+                    </div>
+
+                    <!-- Card 5: 8th Anniversary Card -->
+                    <div class="gallery-card">
+                        <div class="gallery-img-wrapper">
+                            <img src="assets/images/anniversary_8.png" alt="Mathan Dental Clinic 8th Anniversary" class="gallery-img">
+                        </div>
+                    </div>
+
+                    <!-- Card 6: Red Signboard logo -->
+                    <div class="gallery-card">
+                        <div class="gallery-img-wrapper">
+                            <img src="assets/images/signboard_red.png" alt="Mathan Dental Clinic Red Logo Signboard" class="gallery-img">
+                        </div>
+                    </div>
+
+                    <!-- Card 7: Wisdom Tooth x-ray -->
+                    <div class="gallery-card">
+                        <div class="gallery-img-wrapper">
+                            <img src="assets/images/wisdom_tooth.png" alt="Wisdom Tooth Extraction X-ray and Tooth" class="gallery-img">
+                        </div>
+                    </div>
+
+                    <!-- Card 8: Doctor & Saregamapa Contestant -->
+                    <div class="gallery-card">
+                        <div class="gallery-img-wrapper">
+                            <img src="assets/images/doctor_guest.png" alt="Dr. Mathan Kumar with Saregamapa Contestant Laxana" class="gallery-img">
+                        </div>
+                    </div>
+
+                    <!-- Card 9: Braces teeth alignment phases -->
+                    <div class="gallery-card">
+                        <div class="gallery-img-wrapper">
+                            <img src="assets/images/braces_transformation.png" alt="Braces treatment alignment stages" class="gallery-img">
+                        </div>
+                    </div>
+
+                    <!-- Card 10: Clinic waiting lobby corridor -->
+                    <div class="gallery-card">
+                        <div class="gallery-img-wrapper">
+                            <img src="assets/images/clinic_corridor.png" alt="Mathan Dental Clinic Entrance Waiting Corridor" class="gallery-img">
+                        </div>
+                    </div>
+
+                    <!-- Card 11: Doctor in Doorway -->
+                    <div class="gallery-card">
+                        <div class="gallery-img-wrapper">
+                            <img src="assets/images/doctor_doorway.png" alt="Dr. Mathan Kumar at Clinic Doorway" class="gallery-img">
+                        </div>
+                    </div>
+
+                    <!-- Card 12: Dental Procedure -->
+                    <div class="gallery-card">
+                        <div class="gallery-img-wrapper">
+                            <img src="assets/images/dental_procedure.png" alt="Clinical Dental Procedure" class="gallery-img">
+                        </div>
+                    </div>
+
+                    <!-- Card 13: Stacked Panoramic X-rays -->
+                    <div class="gallery-card">
+                        <div class="gallery-img-wrapper">
+                            <img src="assets/images/xray_double.png" alt="Panoramic Dental X-rays Comparison" class="gallery-img">
+                        </div>
+                    </div>
+
+                    <!-- Card 14: Clinic Exterior Balcony view -->
+                    <div class="gallery-card">
+                        <div class="gallery-img-wrapper">
+                            <img src="assets/images/clinic_exterior_balcony.png" alt="Mathan Dental Clinic Balcony and Signage" class="gallery-img">
+                        </div>
+                    </div>
+
+                    <!-- Card 15: Clinic Open Door Entrance -->
+                    <div class="gallery-card">
+                        <div class="gallery-img-wrapper">
+                            <img src="assets/images/clinic_entrance_open.png" alt="Mathan Dental Clinic Open Door Entrance" class="gallery-img">
+                        </div>
+                    </div>
+
+                    <!-- Card 16: Bleeding Gums poster graphic -->
+                    <div class="gallery-card">
+                        <div class="gallery-img-wrapper">
+                            <img src="assets/images/bleeding_gums.png" alt="Bleeding gums disease clinical graphic" class="gallery-img">
+                        </div>
+                    </div>
+
+                    <!-- Card 17: Gum disease & Alzheimer's poster graphic -->
+                    <div class="gallery-card">
+                        <div class="gallery-img-wrapper">
+                            <img src="assets/images/gum_disease_alzheimers.png" alt="Gum disease relation to Alzheimer risk graphic illustration" class="gallery-img">
+                        </div>
+                    </div>
+
+                    <!-- Card 18: Tongue Scraping poster graphic -->
+                    <div class="gallery-card">
+                        <div class="gallery-img-wrapper">
+                            <img src="assets/images/tongue_scraping.png" alt="Morning tongue scraping oral hygiene graphic" class="gallery-img">
+                        </div>
+                    </div>
+
+                    <!-- Card 19: Operatory Room 1 -->
+                    <div class="gallery-card">
+                        <div class="gallery-img-wrapper">
+                            <img src="assets/images/operatory_room_1.png" alt="Mathan Dental Clinic Operatory Suite White Chair" class="gallery-img">
+                        </div>
+                    </div>
+
+                    <!-- Card 20: Operatory Room 2 -->
+                    <div class="gallery-card">
+                        <div class="gallery-img-wrapper">
+                            <img src="assets/images/operatory_room_2.png" alt="Mathan Dental Clinic Operatory Suite Purple Chair" class="gallery-img">
+                        </div>
+                    </div>
+
+                    <!-- Card 21: Sepsis Warning poster graphic -->
+                    <div class="gallery-card">
+                        <div class="gallery-img-wrapper">
+                            <img src="assets/images/sepsis_warning.png" alt="Untreated dental infection sepsis risk graphic" class="gallery-img">
+                        </div>
+                    </div>
+
+                    <!-- Card 22: Losing Tooth Shifting poster graphic -->
+                    <div class="gallery-card">
+                        <div class="gallery-img-wrapper">
+                            <img src="assets/images/losing_tooth_shifting.png" alt="Losing one tooth shifting bite imbalance graphic" class="gallery-img">
+                        </div>
+                    </div>
+
+                    <!-- Card 23: Doctor's Visiting Card -->
+                    <div class="gallery-card">
+                        <div class="gallery-img-wrapper">
+                            <img src="assets/images/visiting_card.png" alt="Dr. M. Mathan Kumar BDS Contact Visiting Card" class="gallery-img">
+                        </div>
+                    </div>
+
+                    <!-- Card 24: Dr. Mathan in Black Scrub -->
+                    <div class="gallery-card">
+                        <div class="gallery-img-wrapper">
+                            <img src="assets/images/doctor_scrub.png" alt="Dr. M. Mathan Kumar Portrait in Black Scrub" class="gallery-img">
+                        </div>
+                    </div>
+
+                    <!-- Card 25: Dr. Mathan in Blue Shirt -->
+                    <div class="gallery-card">
+                        <div class="gallery-img-wrapper">
+                            <img src="assets/images/doctor_blue_shirt.png" alt="Dr. M. Mathan Kumar Portrait in Blue Shirt" class="gallery-img">
+                        </div>
+                    </div>
+
+                    <!-- Card 26: Trophy and Dental Model -->
+                    <div class="gallery-card">
+                        <div class="gallery-img-wrapper">
+                            <img src="assets/images/trophy_model.png" alt="Selfless Service Award Trophy and Trauma Dental Model" class="gallery-img">
+                        </div>
+                    </div>
+
+                    <!-- Card 27: Frosted Glass Door Entry -->
+                    <div class="gallery-card">
+                        <div class="gallery-img-wrapper">
+                            <img src="assets/images/frosted_door.png" alt="Frosted Glass Door Welcome Entrance" class="gallery-img">
+                        </div>
+                    </div>
+                        </div>
+                    </div>
+                    <button class="gallery-control-btn next-btn" id="nextGalleryBtn" aria-label="Next photos">→</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="reviews" class="reviews-section py-large bg-alt">
+            <div class="container">
+                <div class="text-center mb-large">
+                    <span class="section-subtitle">TESTIMONIALS</span>
+                    <h2 class="section-title">Patient Testimonials</h2>
+                    <p class="section-desc max-w-600">Discover experiences shared by families, students, and residents in Coimbatore who chose Mathan Dental Clinic.</p>
+                </div>
+
+                <div class="reviews-carousel-wrapper">
+                    <!-- Carousel Slider container -->
+                    <div class="reviews-slider" id="reviewsSlider">
+                        <div class="review-track" id="reviewTrack">
+                            <!-- Review 1 -->
+                            <div class="review-slide">
+                                <div class="review-header">
+                                    <div class="star-rating">★★★★★</div>
+                                    <span class="jd-source">Justdial Verified Review</span>
+                                </div>
+                                <p class="review-quote">"Dr. Mathan Kumar is extremely professional and polite. I visited for a tooth reshaping and laser cleaning procedure. Absolutely painless, and he explained everything very clearly. Five stars!"</p>
+                                <div class="review-author">
+                                    <div class="author-info">
+                                        <strong class="author-name">Gokul Krishnan</strong>
+                                        <span class="author-meta">Patient since 2022 | Ganapathy</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Review 2 -->
+                            <div class="review-slide">
+                                <div class="review-header">
+                                    <div class="star-rating">★★★★★</div>
+                                    <span class="jd-source">Justdial Verified Review</span>
+                                </div>
+                                <p class="review-quote">"Best multispeciality dental clinic in Ganapathy area. My mother got fixed dentures (prosthodontics) done here. It fits perfectly, and she can chew easily now. Highly recommended."</p>
+                                <div class="review-author">
+                                    <div class="author-info">
+                                        <strong class="author-name">Priya Anand</strong>
+                                        <span class="author-meta">Family Dental Care | Coimbatore</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Review 3 -->
+                            <div class="review-slide">
+                                <div class="review-header">
+                                    <div class="star-rating">★★★★★</div>
+                                    <span class="jd-source">Justdial Verified Review</span>
+                                </div>
+                                <p class="review-quote">"I had a wisdom tooth extraction done by laser dentistry. I was so scared of pain, but Dr. Mathan Kumar made it absolutely simple. The healing was very fast. Very neat and clean clinic."</p>
+                                <div class="review-author">
+                                    <div class="author-info">
+                                        <strong class="author-name">Arun Kumar</strong>
+                                        <span class="author-meta">Laser Surgery Patient</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Carousel Controls -->
+                    <div class="carousel-controls">
+                        <button class="carousel-btn prev-btn" id="prevReviewBtn" aria-label="Previous review">←</button>
+                        <div class="carousel-dots" id="carouselDots">
+                            <span class="dot active" data-index="0"></span>
+                            <span class="dot" data-index="1"></span>
+                            <span class="dot" data-index="2"></span>
+                        </div>
+                        <button class="carousel-btn next-btn" id="nextReviewBtn" aria-label="Next review">→</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Timing Check & Map Section -->
+        <section id="timings" class="timings-section py-large">
+            <div class="container">
+                <div class="timings-grid">
+                    <div class="timings-card">
+                        <span class="section-subtitle">CLINIC HOURS</span>
+                        <h2 class="section-title">Timings & Hours</h2>
+                        
+                        <!-- Live Status Display Box -->
+                        <div id="liveStatusContainer" class="live-status-box checking">
+                            <div class="status-indicator"></div>
+                            <span id="liveStatusText">Checking Clinic Status...</span>
+                        </div>
+
+                        <div class="timings-list">
+                            <div class="time-row">
+                                <span class="day-name">Monday</span>
+                                <span class="day-time">9:30 AM – 1:30 PM &nbsp;|&nbsp; 4:30 PM – 8:30 PM</span>
+                            </div>
+                            <div class="time-row">
+                                <span class="day-name">Tuesday</span>
+                                <span class="day-time">9:30 AM – 1:30 PM &nbsp;|&nbsp; 4:30 PM – 8:30 PM</span>
+                            </div>
+                            <div class="time-row">
+                                <span class="day-name">Wednesday</span>
+                                <span class="day-time">9:30 AM – 1:30 PM &nbsp;|&nbsp; 4:30 PM – 8:30 PM</span>
+                            </div>
+                            <div class="time-row">
+                                <span class="day-name">Thursday</span>
+                                <span class="day-time">9:30 AM – 1:30 PM &nbsp;|&nbsp; 4:30 PM – 8:30 PM</span>
+                            </div>
+                            <div class="time-row">
+                                <span class="day-name">Friday</span>
+                                <span class="day-time">9:30 AM – 1:30 PM &nbsp;|&nbsp; 4:30 PM – 8:30 PM</span>
+                            </div>
+                            <div class="time-row">
+                                <span class="day-name">Saturday</span>
+                                <span class="day-time">9:30 AM – 1:30 PM &nbsp;|&nbsp; 4:30 PM – 8:30 PM</span>
+                            </div>
+                            <div class="time-row sunday-row">
+                                <span class="day-name">Sunday</span>
+                                <span class="day-time text-highlight">Closed (Emergency Only)</span>
+                            </div>
+                        </div>
+
+                        <div class="timings-notice">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
+                            <span>Walk-ins are welcome, but appointments are highly recommended to avoid wait times.</span>
+                        </div>
+                    </div>
+
+                    <!-- Map / Location Card -->
+                    <div class="location-card">
+                        <span class="section-subtitle">VISIT US</span>
+                        <h2 class="section-title">Where We Are</h2>
+                        <p class="location-address">
+                            <strong>Mathan Dental Clinic</strong><br>
+                            RKS Complex, Above Riyas Pharmacy,<br>
+                            Ganapathy, Near Bus Stand,<br>
+                            Coimbatore, Tamil Nadu 641006
+                        </p>
+                        
+                        <div class="map-container">
+                            <!-- Custom styled Map SVG placeholder -->
+                            <div class="map-placeholder">
+                                <div class="map-inner-glow"></div>
+                                <svg class="map-graphic" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <!-- Grid lines mimicking street grid -->
+                                    <path d="M0 20 H100 M0 50 H100 M0 80 H100 M20 0 V100 M50 0 V100 M80 0 V100" stroke="var(--map-grid)" stroke-width="0.5"/>
+                                    <!-- Angled arterial roads -->
+                                    <path d="M0 10 L100 90 M100 10 L0 90" stroke="var(--map-grid)" stroke-width="1.5" stroke-dasharray="2,2"/>
+                                    <!-- Clinic Pin Point -->
+                                    <circle cx="50" cy="50" r="8" fill="var(--color-primary-rgb)" opacity="0.3"/>
+                                    <circle cx="50" cy="50" r="4" fill="var(--color-primary)"/>
+                                </svg>
+                                <div class="map-overlay-info">
+                                    <div class="pin-icon">📍</div>
+                                    <span class="pin-text">Above Riyas Pharmacy, Ganapathy</span>
+                                    <a href="https://maps.google.com/?q=Mathan+Dental+Clinic+Ganapathy+Coimbatore" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-small">Open in Google Maps</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Appointment Booking Section -->
+        <section id="booking" class="booking-section py-large bg-alt">
+            <div class="container">
+                <div class="booking-wrapper">
+                    <div class="booking-grid">
+                        <div class="booking-info-panel">
+                            <span class="section-subtitle">SCHEDULING</span>
+                            <h2 class="section-title text-white">Book Your Consultation Online</h2>
+                            <p class="text-slate-light mb-medium">Select your desired service, date, and preferred time slot below. Our medical team will verify and lock your appointment immediately.</p>
+                            
+                            <div class="booking-perks">
+                                <div class="perk-item">
+                                    <div class="perk-bullet">✓</div>
+                                    <div class="perk-text">Instant booking confirmation via local dashboard</div>
+                                </div>
+                                <div class="perk-item">
+                                    <div class="perk-bullet">✓</div>
+                                    <div class="perk-text">Select specific slots suited to your personal routine</div>
+                                </div>
+                                <div class="perk-item">
+                                    <div class="perk-bullet">✓</div>
+                                    <div class="perk-text">Zero fee booking - pay directly after consultation</div>
+                                </div>
+                            </div>
+
+                            <!-- Appointments Dashboard -->
+                            <div class="appointments-dashboard" id="dashboardBlock">
+                                <h4 class="dashboard-title">Your Appointments Dashboard</h4>
+                                <div id="noBookingsMsg" class="dashboard-empty">
+                                    No booked appointments yet. Fill the form to schedule your visit!
+                                </div>
+                                <div id="bookingsList" class="bookings-list">
+                                    <!-- Filled dynamically by JS -->
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Interactive Booking Form -->
+                        <div class="booking-form-panel">
+                            <form id="appointmentForm" class="booking-form" novalidate>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="fullName">Full Name <span class="required">*</span></label>
+                                        <input type="text" id="fullName" class="form-input" placeholder="e.g. Rahul Sharma" required>
+                                        <div class="form-error" id="fullNameError">Please enter your name</div>
+                                    </div>
+                                </div>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="phoneNumber">Mobile Number <span class="required">*</span></label>
+                                        <div class="phone-input-wrapper">
+                                            <span class="phone-prefix">+91</span>
+                                            <input type="tel" id="phoneNumber" class="form-input" placeholder="9629076996" pattern="[6-9][0-9]{9}" required>
+                                        </div>
+                                        <div class="form-error" id="phoneError">Please enter a valid 10-digit mobile number</div>
+                                    </div>
+                                </div>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="serviceType">Select Dental Service <span class="required">*</span></label>
+                                        <select id="serviceType" class="form-select" required>
+                                            <option value="" disabled selected>Choose a Service...</option>
+                                            <option value="Laser Dentistry">Laser Dentistry (Painless)</option>
+                                            <option value="Tooth Reshaping">Tooth Reshaping & Contouring</option>
+                                            <option value="Oral Surgery">Oral & Maxillofacial Surgery</option>
+                                            <option value="Fixed Prosthodontics">Fixed Prosthodontics (Crown/Bridge)</option>
+                                            <option value="Gums Treatment">Bleeding Gums Treatment</option>
+                                            <option value="General Checkup">Routine Dental Examination</option>
+                                        </select>
+                                        <div class="form-error" id="serviceError">Please select a dental service</div>
+                                    </div>
+                                </div>
+                                <div class="form-row split-row">
+                                    <div class="form-group">
+                                        <label for="bookingDate">Appointment Date <span class="required">*</span></label>
+                                        <input type="date" id="bookingDate" class="form-input" required>
+                                        <div class="form-error" id="dateError">Please select a valid date (Mon-Sat)</div>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="bookingSlot">Select Time Slot <span class="required">*</span></label>
+                                        <select id="bookingSlot" class="form-select" required disabled>
+                                            <option value="" disabled selected>Select Date first...</option>
+                                        </select>
+                                        <div class="form-error" id="slotError">Please choose a preferred time slot</div>
+                                    </div>
+                                </div>
+                                <button type="submit" class="btn btn-primary btn-full mt-medium" id="submitBtn">
+                                    <span>Schedule Appointment</span>
+                                    <span class="loader-spinner" id="formLoader"></span>
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Booking Confirmation Modal -->
+    <div class="modal-backdrop" id="bookingModal">
+        <div class="modal-card">
+            <div class="modal-success-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+            </div>
+            <h3 class="modal-title">Appointment Confirmed!</h3>
+            <p class="modal-body-text">Your appointment has been successfully scheduled. Details have been stored on your local upcoming appointments dashboard.</p>
+            <div class="modal-details-summary" id="modalDetailsText">
+                <!-- Filled dynamically by JS -->
+            </div>
+            <div class="modal-actions">
+                <button class="btn btn-primary" id="closeModalBtn">Proceed</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact & Footer Section -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col brand-col">
+                <a href="#home" class="logo-area">
+                    <!-- Inline SVG Logo for footer too -->
+                    <svg class="logo-svg" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="url(#footerLogoGrad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <defs>
+                            <linearGradient id="footerLogoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#48CAE4" />
+                                <stop offset="100%" stop-color="#C5A880" />
+                            </linearGradient>
+                        </defs>
+                        <path d="M7 12c0 3.87 3.13 7 7 7 1.5 0 2.87-.47 4-1.26a1 1 0 0 0 .37-1.12l-1.5-4.5a1 1 0 0 0-.95-.68H14a3 3 0 0 1-3-3V7.58a1 1 0 0 0-.68-.95l-4.5-1.5a1 1 0 0 0-1.12.37A6.97 6.97 0 0 0 7 12z"></path>
+                        <path d="M18 4v4M16 6h4"></path>
+                    </svg>
+                    <div class="logo-text">
+                        <span class="logo-title text-white">MATHAN</span>
+                        <span class="logo-subtitle text-white">DENTAL CLINIC</span>
+                    </div>
+                </a>
+                <p class="brand-pitch">Quality dental diagnostics, surgery, and cosmetics at Ganapathy, Coimbatore. Restoring smiles and confidence with modern laser-powered precision since 2013.</p>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/mathandentalclinic/" target="_blank" rel="noopener noreferrer" class="social-icon-btn instagram" aria-label="Instagram">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                        <span>Instagram Page</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-col links-col">
+                <h4 class="footer-title">Quick Links</h4>
+                <div class="footer-links-list">
+                    <a href="#home">Home</a>
+                    <a href="#about">About Dr. Mathan Kumar</a>
+                    <a href="#services">Dental Treatments</a>
+                    <a href="#gallery">Clinic Gallery</a>
+                    <a href="#booking">Book Appointment</a>
+                    <a href="#timings">Hours & Timing</a>
+                </div>
+            </div>
+
+            <div class="footer-col contact-col">
+                <h4 class="footer-title">Contact & Landmark</h4>
+                <ul class="footer-contact-list">
+                    <li class="contact-item">
+                        <svg class="contact-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                        <span>RKS Complex, Above Riyas Pharmacy,<br>Ganapathy, Coimbatore - 641006</span>
+                    </li>
+                    <li class="contact-item">
+                        <svg class="contact-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                        <a href="tel:+919629076996" class="contact-link">+91 96290 76996</a>
+                    </li>
+                    <li class="contact-item">
+                        <svg class="contact-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+                        <span>info@mathandentalclinic.com</span>
+                    </li>
+                </ul>
+                
+                <div class="payments-supported">
+                    <span class="payment-title">Accepted Payments:</span>
+                    <div class="payment-badges-grid">
+                        <span class="pay-badge">UPI / GPay</span>
+                        <span class="pay-badge">Credit / Debit Card</span>
+                        <span class="pay-badge">Net Banking</span>
+                        <span class="pay-badge">Cash</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            <p class="copyright">&copy; 2026 Mathan Dental Clinic. All Rights Reserved. | Established in 2013 | Designed with Precision</p>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal for Gallery Enlargements -->
+    <div class="lightbox-modal" id="lightboxModal" aria-hidden="true">
+        <span class="lightbox-close" id="lightboxClose">&times;</span>
+        <img class="lightbox-content" id="lightboxImg" alt="Enlarged gallery photo">
+    </div>
+
+    <!-- Local Application Logic -->
+    <script src="assets/js/app.js"></script>
+</body>
+</html>

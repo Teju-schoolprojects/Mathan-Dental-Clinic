@@ -1,0 +1,3 @@
+# Ignore temporary chat screenshots and duplicate raw uploads in root
+/Screenshot*.png
+/Genearte_a_vedio_for_this_imag*.mp4
